@@ -1,0 +1,16 @@
+venv/
+.venv/
+ai-interview-backend/venv/
+ai-interview-backend/venv_test_313/
+ai-interview-backend/__pycache__/
+ai-interview-backend/.env
+ai-interview-backend/backend_log.txt
+ai-interview-backend/pip_out.txt
+ai-interview-backend/test_out.txt
+ai-interview-backend/err.txt
+ai-interview-frontend/node_modules/
+ai-interview-frontend/.next/
+ai-interview-frontend/frontend_error.log
+Projects.code-workspace
+*.txt
+!txt.txt

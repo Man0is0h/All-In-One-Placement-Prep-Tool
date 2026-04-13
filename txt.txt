@@ -1,0 +1,32 @@
+Awesome! I'm glad to hear it's working flawlessly now.
+
+To run this project again in the future, you just need to start the two servers (Backend and Frontend) in two separate terminal windows. Here is the step-by-step guide:
+
+Step 1: Start the AI Backend (FastAPI)
+Open a terminal and navigate to your backend folder:
+bash
+                    cd C:\Users\MANISH\Desktop\Projects\ai-interview-backend
+Activate your Python virtual environment:
+bash
+                   .\venv\Scripts\activate
+Start the backend server:
+bash
+                   python -m uvicorn main:app --reload --port 8000
+(Wait until you see Uvicorn running on http://127.0.0.1:8000)
+Step 2: Start the Web UI (Next.js)
+Open a second terminal window and navigate to your frontend folder:
+bash
+                    cd C:\Users\MANISH\Desktop\Projects\ai-interview-frontend
+Start the development server:
+bash
+                   npm run dev
+(Wait until you see Ready in ...)
+Step 3: Open the Application
+Once both servers are running, just open your web browser and go to: http://localhost:3000
+
+(Tip: I left these exact commands inside your 
+
+C:\Users\MANISH\Desktop\Projects\run.txt
+ file as well, so you can always reference them there if you forget!)
+
+Let me know if you want to add any other features to the interview platform!
